@@ -26,7 +26,7 @@ DotDev is a dark theme for Visual Studio Code designed for developer productivit
 ### Via Command Line
 
 ```bash
-code --install-extension dotdevdotdev.dotdev-theme
+code --install-extension dotdev-dotdev.dotdev-theme
 ```
 
 ## 🚀 Usage
